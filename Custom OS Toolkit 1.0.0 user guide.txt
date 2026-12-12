@@ -1,0 +1,16 @@
+Custom OS Toolkit 1.0.0
+-this is a pre-release version,please for improvements if you have any code or feedback you want to contribute,send it to adambrown420523@gmail.com
+the goal of this program is to be a diagnostics program,and a bash script addon manager,and to be used within laws and policies of anyone you are around,service you use, or region you live in government
+-i am not responsible for any user activity with the program,it is up to the user what they do with the program and all proceeding actions
+for installing:
+this can be done via GUI or CLI
+CLI:use sudo apt (program)
+GUI:the package manager
+
+use:
+the live toggle can be turned of to get a snapshot of the data being used to troubleshoot
+this can export logs via a .txt file
+addons are bash scripts
+
+liscense:
+Licensed under the GNU General Public License v3.0 (GPL-3.0).
